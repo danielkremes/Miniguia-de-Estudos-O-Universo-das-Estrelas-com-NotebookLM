@@ -1,4 +1,4 @@
-# 🌟 Miniguia de Estudos: O Universo das Estrelas com NotebookLM
+# [🌟 Miniguia de Estudos: O Universo das Estrelas com NotebookLM](https://notebook.google.com/notebook/2f92a164-975a-402a-8f70-3c7ac5151278)
 
 ## 🎯 Contexto e Objetivos
 Este repositório foi criado como parte do desafio prático de Active Learning guiado por Inteligência Artificial da DIO [1]. O assunto de interesse escolhido para este Caderno Temático é a **Astronomia**, focando especificamente na formação, no ciclo de vida e na classificação das estrelas.
